@@ -1,3 +1,2 @@
-# Stokmatik programı: projeyi bilgisayarınızın c:/ sürücüne atıp bin klasörü içersinden başlatın yakında kurulum dosyası # olacak
-
-## RC sürümüdür.
+# STOKMATİK Açık Kaynak kodlu stok yönetim otomasyonu projesi.
+![](http://www.seckinumur.com/img/portfolio/portfolio-2.PNG)
